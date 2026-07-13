@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Digital Wallet</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" /> -->
+    <base href="/">
+    <link rel="manifest" href="/manifest.json">
+    <script src="env.js"></script>
+    <!-- <script src="env.js" type="text/javascript"></script> -->
+
+    <!-- <script src="./assets/config/env.js" type="text/javascript"></script> -->
+
+  </head>
+  <body>
+    <ngx-app></ngx-app>
+
+   <script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/node-forge@0.7.0/dist/forge.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
+   <!-- <script type="text/javascript">
+      // Call this code when the page is done loading.
+      $(function() {
+
+// Run a quick encryption/decryption when they click.
+$(document).ready(function() {
+
+  var publicKey = forge.pki.publicKeyFromPem(`-----BEGIN PUBLIC KEY-----
+      MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCt7URFu7m1MGeGdEZ7FGy7ws4Y
+      AFnLvrn1DyEUW3kePYiXMv6B20Xkb13fv0iVW0NEDQLfVuYuMajtarpiOLmb4Rox
+      FclnUERr34GMsIv3S1q7seAitvs4S/5PO1ZRSOg/UP5OL67kEcQ7m3/9o3fMunLF
+      0gcpiElCd6zYhL6sJwIDAQAB
+      -----END PUBLIC KEY-----`);
+
+          // convert string to UTF-8 encoded bytes
+          var buffer = forge.util.createBuffer("d5fce9709e9cae77db9ecf540758e7c3d6787acd");
+  var bytes = buffer.getBytes();
+
+  // encrypt data with a public key using RSAES PKCS#1 v1.5
+  var encrypted = publicKey.encrypt(bytes, 'RSAES-PKCS1-V1_5');
+
+  // base64-encode encrypted data to send to server
+  var b64Encoded = forge.util.encode64(encrypted);
+  console.log(b64Encoded);
+localStorage.setItem("encryption data " , JSON.stringify(b64Encoded));
+});
+});
+</script> -->
+  </body>
+</html>
